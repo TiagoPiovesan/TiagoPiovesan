@@ -66,8 +66,8 @@
  
 ### 📊 GitHub Stats
  
-![Tiago's GitHub stats](https://github-readme-stats.vercel.app/api?username=TiagoPiovesan&show_icons=true&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TiagoPiovesan&layout=compact&hide_border=true)
+![Tiago's GitHub stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
  
 ---
  
